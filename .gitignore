@@ -1,0 +1,49 @@
+# Dependencies and package-manager state
+node_modules/
+.pnpm-store/
+
+# Build and tool output
+dist/
+.vite/
+coverage/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Local environment files. Keep the documented template.
+.env
+.env.*
+!.env.example
+*.local
+
+# Private deployment inputs
+.private/
+branding/
+reference/brand-logo-source.*
+public/branding/
+public/assets/brand-mark*
+public/favicon*.png
+public/apple-touch-icon*.png
+public/site.webmanifest
+public/**/favicon-32x32.png
+public/**/apple-touch-icon.png
+public/**/icon-192.png
+public/**/icon-512.png
+public/**/og-image.png
+
+# Generated design and QA artifacts
+tmp/
+qa/
+design-qa.md
+current-preview.png
+implementation-*.png
+interaction-palette-spark.png
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
